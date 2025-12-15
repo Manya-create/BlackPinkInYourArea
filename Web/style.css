@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: white;
+}
+
+header {
+  background: #ff4da6;
+  color: black;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: black;
+  padding: 10px;
+}
+
+nav a {
+  color: #ff4da6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  background: black;
+  color: #ff4da6;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+footer {
+  background: black;
+  text-align: center;
+  padding: 15px;
+  color: gray;
+}
+
+.light-theme {
+  background-color: white;
+  color: black;
+}
